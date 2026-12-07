@@ -147,6 +147,9 @@ section.wrap { padding: 48px 0; }
 .detail-page { min-height: 65vh; padding-top: 56px; padding-bottom: 72px; }
 .page-heading { margin-bottom: 40px; }
 .page-heading h1 { max-width: 20ch; }
+.page-heading h1.about-line {
+  white-space: normal;
+}
 .detail-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -381,3 +384,57 @@ section.wrap { padding: 48px 0; }
 }
 .menu-overlay.open { opacity: 1; visibility: visible; }
 body.menu-open { overflow: hidden; }
+
+/* About Me heading override */
+.page-heading h1.about-line {
+  max-width: none;
+  width: 100%;
+  white-space: nowrap;
+  font-size: clamp(1.5rem, 3.2vw, 2.25rem);
+}
+
+@media (max-width: 720px) {
+  .page-heading h1.about-line {
+    white-space: normal;
+  }
+}
+
+/* Hobbies */
+.hobbies-section {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+.hobbies-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px 24px;
+  margin: 0;
+  padding-left: 20px;
+  color: var(--muted);
+}
+.hobbies-list li { padding: 4px 0; }
+
+/* Travel */
+.Travel-section {
+  margin-top: 32px;
+}
+
+/* Country flags */
+.countries-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.flag {
+  display: inline-grid;
+  width: 36px;
+  height: 28px;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  font-size: 1.25rem;
+  line-height: 1;
+}
