@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experience | Isaiah Rivera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="side-menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <aside class="side-menu" id="side-menu" aria-hidden="true">
+    <div class="side-menu-inner">
+      <button class="menu-close" id="menu-close" type="button" aria-label="Close menu">×</button>
+      <nav aria-label="Sidebar navigation">
+        <a href="index.html">Home</a>
+        <a href="about-me.html">About Me</a>
+        <a href="docs/Isaiah%20Rivera%20Resume.pdf">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+      </nav>
+    </div>
+  </aside>
+  <button class="menu-overlay" id="menu-overlay" type="button" aria-label="Close menu" tabindex="-1"></button>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">Isaiah<span> Rivera</span></a>
+      <button id="theme" class="theme" type="button" aria-label="Toggle light and dark theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main" class="detail-page wrap">
+    <header class="page-heading">
+      <p class="eyebrow mono">Experience</p>
+      <h1>Industrial software, infrastructure, and reliability.</h1>
+    </header>
+
+    <section class="experience-list">
+      <article class="experience-card">
+        <img class="experience-logo" src="photos/tesla-logo.png" alt="Tesla logo">
+        <p class="when mono">Jul 2022 – Jun 2026</p>
+        <h2>Software Engineer, Tesla</h2>
+        <p>Owned production-critical manufacturing applications and led fleet-scale SCADA, Linux host, reliability, automation, and monitoring initiatives.</p>
+      </article>
+      <article class="experience-card">
+        <img class="experience-logo" src="photos/rockwell-logo.png" alt="Rockwell Automation logo">
+        <p class="when mono">Jan 2018 – Mar 2022</p>
+        <h2>Systems Design Engineer, Rockwell Automation</h2>
+        <p>Designed and integrated manufacturing execution systems for greenfield EV operations while leading projects across technical and customer teams.</p>
+      </article>
+      <article class="experience-card">
+        <img class="experience-logo" src="photos/fsu-logo.png" alt="Florida State University logo">
+        <p class="when mono">2013–2017</p>
+        <h2>Florida State University</h2>
+        <p>Bachelor of Science in Chemical Engineering.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="wrap foot mono">
+    <span>© <span id="year">2026</span> Isaiah Rivera</span>
+    <span>Remote, USA</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

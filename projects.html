@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Isaiah Rivera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="side-menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <aside class="side-menu" id="side-menu" aria-hidden="true">
+    <div class="side-menu-inner">
+      <button class="menu-close" id="menu-close" type="button" aria-label="Close menu">×</button>
+      <nav aria-label="Sidebar navigation">
+        <a href="index.html">Home</a>
+        <a href="about-me.html">About Me</a>
+        <a href="docs/Isaiah%20Rivera%20Resume.pdf">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+      </nav>
+    </div>
+  </aside>
+  <button class="menu-overlay" id="menu-overlay" type="button" aria-label="Close menu" tabindex="-1"></button>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">Isaiah<span> Rivera</span></a>
+      <button id="theme" class="theme" type="button" aria-label="Toggle light and dark theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main" class="detail-page wrap">
+    <header class="page-heading">
+      <p class="eyebrow mono">Projects</p>
+      <h1>Selected work and technical initiatives.</h1>
+    </header>
+
+    <div class="detail-cards">
+      <article class="card"><h2>SCADA Fleet Migration</h2><p>Led a fleet-wide upgrade of 1,000+ production Ignition SCADA instances alongside host OS modernization with no unplanned downtime.</p><ul class="tags mono"><li>Ignition</li><li>SCADA</li><li>Ubuntu</li><li>Linux</li></ul></article>
+      <article class="card"><h2>Deployment Automation</h2><p>Automated the deployment of 300+ Linux application services with Ansible, reducing deployment time from days to hours.</p><ul class="tags mono"><li>Ansible</li><li>Automation</li><li>Linux</li><li>IaC</li></ul></article>
+      <article class="card"><h2>Reliability Program</h2><p>Completed root-cause analyses for major incidents and delivered preventive fixes that reduced repeat incidents over time.</p><ul class="tags mono"><li>RCA</li><li>Reliability</li><li>Monitoring</li></ul></article>
+      <article class="card"><h2>Developer Tooling</h2><p>Built Python tools and GitHub Actions workflows adopted by engineering teams to automate updates and versioning.</p><ul class="tags mono"><li>Python</li><li>GitHub Actions</li><li>GitHub API</li></ul></article>
+    </div>
+  </main>
+
+  <footer class="wrap foot mono">
+    <span>© <span id="year">2026</span> Isaiah Rivera</span>
+    <span>Remote, USA</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
