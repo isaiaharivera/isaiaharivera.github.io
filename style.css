@@ -70,7 +70,7 @@ a { color: inherit; }
   border-bottom: 1px solid var(--border);
 }
 .nav-inner { display: flex; align-items: center; gap: 24px; height: 60px; }
-.brand { font-family: var(--mono); font-weight: 500; text-decoration: none; }
+.brand { margin-left: 52px; font-family: var(--mono); font-weight: 500; text-decoration: none; }
 .brand span { color: var(--accent); }
 .nav nav { display: flex; gap: 20px; margin-left: auto; }
 .nav nav a { text-decoration: none; color: var(--muted); font-size: 0.92rem; }
@@ -84,8 +84,8 @@ a { color: inherit; }
 /* Hero */
 .hero { padding: 56px 0 32px; }
 .hero-banner {
-  width: 100%; aspect-ratio: 16 / 7;
-  max-height: 320px; margin-bottom: 24px; overflow: hidden;
+  width: min(100%, 800px); aspect-ratio: 16 / 6;
+  height: auto; max-height: 240px; margin: 0 auto 24px; overflow: hidden;
   border: 1px solid var(--border); border-radius: 16px;
   background: linear-gradient(135deg, var(--surface), var(--border));
 }
@@ -94,11 +94,11 @@ a { color: inherit; }
   object-fit: cover; object-position: center 50%;
 }
 .hero-profile {
-  display: grid; grid-template-columns: 1fr;
-  justify-items: center; text-align: center; gap: 28px;
+  display: grid; grid-template-columns: 140px minmax(0, 1fr);
+  align-items: center; gap: 28px;
 }
 .headshot {
-  position: relative; width: 180px; max-width: 100%; aspect-ratio: 1;
+  position: relative; width: 140px; max-width: 100%; aspect-ratio: 1;
   overflow: hidden; border: 3px solid var(--surface);
   border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 1px var(--border);
 }
@@ -186,11 +186,12 @@ section.wrap { padding: 48px 0; }
 /* Responsive layout */
 @media (max-width: 720px) {
   .nav nav { display: none; }
+  .brand { margin-left: 52px; }
   .theme { margin-left: auto; }
   .hero { padding: 56px 0 32px; }
-  .hero-banner { aspect-ratio: 16 / 7; }
+  .hero-banner { width: 100%; aspect-ratio: 16 / 7; max-height: 220px; }
   .hero-profile { grid-template-columns: 1fr; justify-items: center; text-align: center; }
-  .headshot { width: 150px; }
+  .headshot { width: 120px; }
   .cta { justify-content: center; }
   .job { grid-template-columns: 1fr; gap: 6px; }
 }
