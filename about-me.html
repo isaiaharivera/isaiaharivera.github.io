@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me | Isaiah Rivera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="side-menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <aside class="side-menu" id="side-menu" aria-hidden="true">
+    <div class="side-menu-inner">
+      <button class="menu-close" id="menu-close" type="button" aria-label="Close menu">×</button>
+      <nav aria-label="Sidebar navigation">
+        <a href="index.html">Home</a>
+        <a href="about-me.html">About Me</a>
+        <a href="docs/Isaiah%20Rivera%20Resume.pdf">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+      </nav>
+    </div>
+  </aside>
+  <button class="menu-overlay" id="menu-overlay" type="button" aria-label="Close menu" tabindex="-1"></button>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">Isaiah<span> Rivera</span></a>
+      <button id="theme" class="theme" type="button" aria-label="Toggle light and dark theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main" class="detail-page wrap">
+    <header class="page-heading">
+      <p class="eyebrow mono">About Me</p>
+      <h1 class="about-line">Amateur volleyball player.</h1>
+      <h1 class="about-line">Professional software engineer.</h1>
+    </header>
+
+    <section class="detail-grid">
+      <div class="headshot detail-headshot" aria-label="Headshot">
+        <img src="photos/header-photo.jpg" alt="Isaiah Rivera">
+      </div>
+      <div class="detail-copy">
+        <p class="lead">I graduated from Florida State University, with a degree in Chemical Engineering. However, I quickly found a path toward software after going through Rockwell Automation's engineer in training program.</p>
+        <p class="lead">From then I have focused primarily on large scale production ready software systems for all types of industries but mainly EV manufacturing.</p>
+        <p class="lead">Ranging from MES, ERP, SCADA, and "include your preferred acronyms here". I have designed, developed, integrated, maintained, and relentlessly improved a wide range of software and software architecture.</p>
+      </div>
+    </section>
+
+    <section class="hobbies-section" aria-labelledby="hobbies-h">
+      <h2 id="hobbies-h" class="mono sec">Hobbies</h2>
+      <ul class="hobbies-list">
+        <li>Volleyball Beach & Indoor</li>
+        <li>Board Games</li>
+        <li>Tinkering with home automation</li>
+        <li>Hiking</li>
+        <li>Dog Dad</li>
+        <li>home barista</li>
+        <li>fantasy football</li>
+        <li>hosting dinner parties</li>
+      </ul>
+    </section>
+    
+    <section class="Travel-section" aria-labelledby="travel-h">
+      <h2 id="travel-h" class="mono sec">Travel</h2>
+      <ul class="countries-list">
+        <img src="photos/flags/us.svg" alt="United States" width="36" height="24">
+        <img src="photos/flags/jp.svg" alt="Japan" width="36" height="24">
+        <img src="photos/flags/is.svg" alt="Iceland" width="36" height="24">
+        <img src="photos/flags/in.svg" alt="India" width="36" height="24">
+        <img src="photos/flags/mx.svg" alt="Mexico" width="36" height="24">
+        <img src="photos/flags/ca.svg" alt="Canada" width="36" height="24">
+        <img src="photos/flags/nl.svg" alt="Netherlands" width="36" height="24">
+        <img src="photos/flags/cr.svg" alt="Costa Rica" width="36" height="24">
+        <img src="photos/flags/es.svg" alt="Spain" width="36" height="24">
+        <img src="photos/flags/pt.svg" alt="Portugal" width="36" height="24">
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot mono">
+    <span>© <span id="year">2026</span> Isaiah Rivera</span>
+    <span>Remote, USA</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
