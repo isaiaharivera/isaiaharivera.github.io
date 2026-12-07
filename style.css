@@ -1,4 +1,5 @@
 :root {
+  /* Theme tokens */
   --bg: #0b0f14;
   --surface: #121821;
   --border: #1f2937;
@@ -10,6 +11,7 @@
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
+/* Light mode preferences */
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
     --bg: #f7f8fa;
@@ -22,6 +24,7 @@
   }
 }
 
+/* Explicit light theme */
 :root[data-theme="light"] {
   --bg: #f7f8fa;
   --surface: #ffffff;
@@ -32,6 +35,7 @@
   --accent-ink: #ffffff;
 }
 
+/* Global reset and base styles */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 
@@ -44,10 +48,12 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Reusable utilities */
 .mono { font-family: var(--mono); }
 .wrap { width: min(1040px, 100% - 32px); margin-inline: auto; }
 a { color: inherit; }
 
+/* Skip navigation link */
 .skip {
   position: absolute; left: -999px; top: 8px;
   background: var(--accent); color: var(--accent-ink);
@@ -55,6 +61,7 @@ a { color: inherit; }
 }
 .skip:focus { left: 8px; }
 
+/* Navigation */
 /* Nav */
 .nav {
   position: sticky; top: 0; z-index: 10;
@@ -84,6 +91,7 @@ h1 {
 }
 .lead { color: var(--muted); font-size: 1.1rem; max-width: 62ch; margin: 0 0 28px; }
 
+/* Call-to-action buttons */
 .cta { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
   display: inline-block; padding: 10px 18px; border-radius: 8px;
@@ -137,19 +145,24 @@ section.wrap { padding: 48px 0; }
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px 24px; }
 .group h3 { margin: 0 0 10px; font-size: 0.95rem; font-weight: 600; }
 
+/* Education */
 .edu { margin: 0; color: var(--muted); }
 .edu strong { color: var(--text); }
 
+/* Contact */
 .contact { padding-bottom: 72px; }
 
+/* Footer */
 .foot {
   display: flex; justify-content: space-between; gap: 12px;
   padding: 24px 0 40px; border-top: 1px solid var(--border);
   color: var(--muted); font-size: 0.8rem;
 }
 
+/* Keyboard focus */
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
+/* Responsive layout */
 @media (max-width: 720px) {
   .nav nav { display: none; }
   .theme { margin-left: auto; }
@@ -157,12 +170,56 @@ section.wrap { padding: 48px 0; }
   .job { grid-template-columns: 1fr; gap: 6px; }
 }
 
+/* Reduced-motion preferences */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
 
+/* Print styles */
 @media print {
   .nav, .theme, .cta { display: none; }
   body { background: #fff; color: #000; }
 }
+
+/* Side menu */
+.menu-button {
+  position: fixed; top: 12px; left: 16px; z-index: 30;
+  width: 36px; height: 36px; padding: 8px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  background: var(--surface); color: var(--text);
+  border: 1px solid var(--border); border-radius: 8px; cursor: pointer;
+}
+.menu-button span {
+  display: block; width: 100%; height: 2px;
+  background: currentColor; border-radius: 2px;
+}
+.menu-button:hover { border-color: var(--accent); }
+
+.side-menu {
+  position: fixed; inset: 0 auto 0 0; z-index: 40;
+  width: min(280px, 82vw); background: var(--surface);
+  border-right: 1px solid var(--border);
+  transform: translateX(-100%); transition: transform 0.25s ease;
+}
+.side-menu.open { transform: translateX(0); }
+.side-menu-inner { height: 100%; padding: 72px 24px 24px; }
+.menu-close {
+  position: absolute; top: 12px; right: 16px;
+  width: 36px; height: 36px; background: none; color: var(--text);
+  border: 1px solid var(--border); border-radius: 8px;
+  font-size: 1.5rem; line-height: 1; cursor: pointer;
+}
+.side-menu nav { display: flex; flex-direction: column; gap: 4px; }
+.side-menu nav a {
+  padding: 12px 10px; border-radius: 8px;
+  text-decoration: none; color: var(--text); font-weight: 500;
+}
+.side-menu nav a:hover { background: var(--border); color: var(--accent); }
+.menu-overlay {
+  position: fixed; inset: 0; z-index: 35;
+  border: 0; background: rgb(0 0 0 / 55%);
+  opacity: 0; visibility: hidden; transition: opacity 0.25s ease, visibility 0.25s;
+}
+.menu-overlay.open { opacity: 1; visibility: visible; }
+body.menu-open { overflow: hidden; }
