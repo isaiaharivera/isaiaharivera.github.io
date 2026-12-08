@@ -117,7 +117,7 @@ a { color: inherit; }
 /* Sections */
 section.wrap { padding: 48px 0; }
 .sec {
-  color: #1f5f43;
+  color: var(--accent);
   font-weight: 700;
   font-size: 0.9rem;
   margin: 0 0 24px;
@@ -293,7 +293,7 @@ section.wrap { padding: 48px 0; }
 /* Responsive layout */
 @media (max-width: 720px) {
   .nav nav { display: none; }
-  .brand { margin-right: 52px; margin-left: 10px; }
+  .brand { margin-right: 52px; margin-left: 44px; }
   .theme { top: 12px; right: 16px; margin-left: 0; }
   .hero { padding: 56px 0 32px; }
   /* .hero-banner { display: none; } */
