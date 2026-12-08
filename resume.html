@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Resume for Isaiah Rivera, a platform and DevOps focused software engineer.">
+  <title>Resume | Isaiah Rivera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="side-menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <aside class="side-menu" id="side-menu" aria-hidden="true">
+    <div class="side-menu-inner">
+      <button class="menu-close" id="menu-close" type="button" aria-label="Close menu">×</button>
+      <nav aria-label="Sidebar navigation">
+        <a href="index.html">Home</a>
+        <a href="about-me.html">About Me</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+      </nav>
+    </div>
+  </aside>
+  <button class="menu-overlay" id="menu-overlay" type="button" aria-label="Close menu" tabindex="-1"></button>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">Isaiah<span> Rivera</span></a>
+      <button id="theme" class="theme" type="button" aria-label="Toggle light and dark theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main" class="detail-page wrap resume-page">
+    <header class="page-heading resume-heading">
+      <p class="eyebrow mono">Resume</p>
+      <h1>Isaiah Rivera</h1>
+      <ul class="resume-contact">
+        <li><a href="mailto:rivera.a.isaiah@gmail.com">rivera.a.isaiah@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/isaiah-a-rivera" rel="noopener">LinkedIn</a></li>
+      </ul>
+      <a class="btn primary" href="docs/Isaiah%20Rivera%20Resume.pdf" download="Isaiah Rivera Resume.pdf">Download PDF resume</a>
+    </header>
+
+    <section class="resume-section" aria-labelledby="summary-h">
+      <h2 id="summary-h" class="mono sec">Summary</h2>
+      <p>Platform/DevOps focused software engineer with 8+ years developing and managing production-critical systems. Specializing in Linux VMs, Kubernetes, CI/CD, SCADA, and reliability at scale.</p>
+    </section>
+
+    <section class="resume-section" aria-labelledby="skills-h">
+      <h2 id="skills-h" class="mono sec">Skills &amp; abilities</h2>
+      <dl class="resume-skills">
+        <div><dt>Languages</dt><dd>Python, Java</dd></div>
+        <div><dt>Containers &amp; Orchestration</dt><dd>Kubernetes, Docker, Helm, kubectl, Argo CD</dd></div>
+        <div><dt>CI/CD &amp; Automation</dt><dd>Jenkins, GitHub Actions, Ansible, Artifactory, IaC</dd></div>
+        <div><dt>Monitoring &amp; Observability</dt><dd>Grafana, Splunk, Opsgenie, Telegraf, OpenTelemetry</dd></div>
+        <div><dt>Databases</dt><dd>MySQL, MSSQL, Postgres, InfluxDB, FoundationDB</dd></div>
+        <div><dt>Operating Systems</dt><dd>Linux (Ubuntu), Windows</dd></div>
+        <div><dt>Industrial / SCADA</dt><dd>Ignition, Kepware, ThingWorx, FactoryTalk Suites</dd></div>
+      </dl>
+    </section>
+
+    <section class="resume-section" aria-labelledby="experience-h">
+      <h2 id="experience-h" class="mono sec">Experience</h2>
+      <article class="resume-job">
+        <h3>Tesla</h3>
+        <p class="resume-roleline"><strong>Software Engineer</strong><span>July 2022 – June 2026</span></p>
+        <ul>
+          <li>Led the Ignition v7.9 to v8.1 migration across 1,000+ production SCADA instances, coordinating cross-functional teams to deliver 8 years of platform enhancements with no unplanned downtime or impact to production; paired it with OS upgrades from Ubuntu 16.04 to 24.04, retiring end-of-life hosts.</li>
+          <li>Performed root cause analyses for 100+ major incidents and delivered short- and long-term fixes, cutting repeat incidents by 70% over a 3-year span.</li>
+          <li>Owned 20+ production-critical applications supporting vehicle manufacturing, maintaining high availability against a 99.99% target.</li>
+          <li>Built Python tools and GitHub Actions workflows adopted by 100+ engineers across internal teams to automate system updates and add versioning. The integration leveraged GitHub APIs called via Ignition through a Python script.</li>
+          <li>Automated deployment of 300+ application services on Linux VMs using Ansible, reducing deploy time from days to hours.</li>
+          <li>Developed monitoring and alerting (Grafana, Splunk, Opsgenie) that decreased incident detection time and alert noise.</li>
+        </ul>
+      </article>
+      <article class="resume-job">
+        <h3>Rockwell Automation</h3>
+        <p class="resume-roleline"><strong>Systems Design Engineer</strong><span>January 2018 – March 2022</span></p>
+        <ul>
+          <li>Integrated MES systems (FT Production Centre) for greenfield EV manufacturing.</li>
+          <li>Led full-scale projects from discovery and proposal through onsite execution, directing a team of remote developers, onsite staff, and customers.</li>
+          <li>Regional representative covering Dallas/Houston area for customers requiring software solutions. Gross sales for self-led projects, ~2.5M/year.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="resume-section" aria-labelledby="education-h">
+      <h2 id="education-h" class="mono sec">Education</h2>
+      <h3>Florida State University</h3>
+      <p>Bachelor of Engineering - Chemical Engineering</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot mono">
+    <span>© <span id="year">2026</span> Isaiah Rivera</span>
+    <span>Remote, USA</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -161,6 +161,46 @@ section.wrap { padding: 48px 0; }
 .detail-headshot { width: 180px; }
 .detail-copy p { color: var(--muted); }
 .detail-copy .lead { color: var(--text); }
+.resume-heading h1 { max-width: none; }
+.resume-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 16px 0 24px;
+  padding: 0;
+  color: var(--muted);
+  list-style: none;
+}
+.resume-contact a { color: inherit; }
+.resume-contact a:hover { color: var(--accent); }
+.resume-section {
+  margin-bottom: 16px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.resume-section > :last-child { margin-bottom: 0; }
+.resume-section > h2 { margin-bottom: 18px; }
+.resume-section h3 { margin: 0 0 8px; }
+.resume-section p { color: var(--muted); }
+.resume-skills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 24px;
+  margin: 0;
+}
+.resume-skills dt { font-weight: 600; }
+.resume-skills dd { margin: 2px 0 0; color: var(--muted); }
+.resume-job + .resume-job { margin-top: 28px; }
+.resume-roleline {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+}
+.resume-job ul { padding-left: 20px; color: var(--muted); }
+.resume-job li + li { margin-top: 8px; }
 .detail-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -295,6 +335,7 @@ section.wrap { padding: 48px 0; }
   .nav nav { display: none; }
   .brand { margin-right: 52px; margin-left: 44px; }
   .theme { top: 12px; right: 16px; margin-left: 0; }
+  .resume-skills { grid-template-columns: 1fr; }
   .hero { padding: 56px 0 32px; }
   /* .hero-banner { display: none; } */
   .hero-profile { grid-template-columns: 1fr; justify-items: center; text-align: center; }
